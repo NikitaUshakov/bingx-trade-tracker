@@ -1,0 +1,6 @@
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
+# Опционально, только для прод-хранилища в Google Sheets (без них — CSV):
+gspread>=6.0
+google-auth>=2.0

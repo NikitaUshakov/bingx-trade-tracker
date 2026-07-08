@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# Локальные выводы трекера (CSV-режим) и креды Google — не коммитим
+snapshots.csv
+alerts.csv
+service_account.json
